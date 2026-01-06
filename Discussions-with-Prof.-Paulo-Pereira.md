@@ -42,7 +42,7 @@
 
 * 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
 * 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
-* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - 51682 g03
 * 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg28.git 51618 Francisco 51619 Martim 51620 Radesh
 * 16:00 - 17:00 - https://github.com/isel-leic-pdm/course-assignment-leicg11.git , 50462, 50483
 
