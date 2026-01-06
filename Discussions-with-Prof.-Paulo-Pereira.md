@@ -36,12 +36,12 @@
 * 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
 * 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
 * 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
-* 16:00 - 17:00 - available, insert here the repo URI and students' numbers.
+* 16:00 - 17:00 - https://github.com/isel-leic-pdm/course-assignment-leicg12.git, 50055 João Martins, 51497 Tiago Praia, 51498 Afonso Praia
 
 ## 2026-01-22 - thursday
 
 * 10:00 - 11:00 - https://github.com/isel-leic-pdm/course-assignment-leirtg11.git , 50411 Gonçalo Campos, 50881 Tomás Figueiredo.
-* 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leicg07, 51624, 51807, 51808
+* 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leicg07, 51807, 51808, 51624
 * 14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leicg03.git 51682, 51690, 51457
 * 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg28.git 51618 Francisco 51619 Martim 51620 Radesh
 * 16:00 - 17:00 - https://github.com/isel-leic-pdm/course-assignment-leicg11.git , 50462, 50483
