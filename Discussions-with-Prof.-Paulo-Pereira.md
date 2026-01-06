@@ -2,7 +2,7 @@
 
 ## 2026-01-08 - thursday
 
-* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 10:00 - 11:00 - https://github.com/isel-leic-pdm/course-assignment-leirtg02 Diogo Cardoso 51474, Daniel Santos 51701, Paulo Magalhães 51702
 * 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
 * 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
 * 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
