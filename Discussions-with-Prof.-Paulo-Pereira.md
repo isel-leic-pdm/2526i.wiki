@@ -49,6 +49,6 @@
 ## 2026-01-23 - friday
 
 * 10:00 - 11:00 - https://github.com/isel-leic-pdm/course-assignment-leicg18 , 51445, 51447, 51484
-* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - 51423, 51271.
 * 14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leic14.git 50467 Guilherme e Andre 51766
 * 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
