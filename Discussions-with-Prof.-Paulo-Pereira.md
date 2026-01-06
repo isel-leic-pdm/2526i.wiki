@@ -20,7 +20,7 @@
 * 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
 * 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
 * 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
-* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg02.git Gabriel Mano 51951, Thierry Simões 51967
 * 16:00 - 17:00 - available, insert here the repo URI and students' numbers.
 
 ## 2026-01-16 - friday
