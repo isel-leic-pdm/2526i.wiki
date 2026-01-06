@@ -10,7 +10,7 @@
 
 ## 2026-01-09 - friday
 
-* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 10:00 - 11:00 - https://github.com/isel-leic-pdm/course-assignment-leicg31.git, Rafael Reis 51870, Sara Ricardo 51741
 * 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
 * 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
 * 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
