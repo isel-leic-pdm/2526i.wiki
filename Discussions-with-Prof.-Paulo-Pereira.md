@@ -32,7 +32,7 @@
 
 ## 2026-01-20 - tuesday
 
-* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 10:00 - 11:00 - https://github.com/isel-leic-pdm/course-assignment-leicg33 Rodrigo Simões 51405, André Galvão 51510
 * 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
 * 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
 * 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg06.git Diogo Teixeira 50506 , André Vaz 51585 , Miguel Pinto 51557
