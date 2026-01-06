@@ -1,54 +1,54 @@
-# Calendário de discussões - turmas do Prof. Paulo Pereira
+# Schedule
 
-## 2026-01-08 - quinta-feira
+## 2026-01-08 - thursday
 
-* 10:00 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
-* 11:00 - 12:00 - disponível, colocar URI do repositório e números dos alunos.
-* 14:00 - 15:00 - disponível, colocar URI do repositório e números dos alunos.
-* 15:00 - 16:00 - disponível, colocar URI do repositório e números dos alunos.
-* 16:00 - 17:00 - disponível, colocar URI do repositório e números dos alunos.
+* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
+* 16:00 - 17:00 - available, insert here the repo URI and students' numbers.
 
-## 2026-01-09 - sexta-feira
+## 2026-01-09 - friday
 
-* 10:00 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
-* 11:00 - 12:00 - disponível, colocar URI do repositório e números dos alunos.
-* 14:00 - 15:00 - disponível, colocar URI do repositório e números dos alunos.
-* 15:00 - 16:00 - disponível, colocar URI do repositório e números dos alunos.
+* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
 
-## 2026-01-14 - terça-feira
+## 2026-01-14 - tuesday
 
-* 10:00 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
-* 11:00 - 12:00 - disponível, colocar URI do repositório e números dos alunos.
-* 14:00 - 15:00 - disponível, colocar URI do repositório e números dos alunos.
-* 15:00 - 16:00 - disponível, colocar URI do repositório e números dos alunos.
-* 16:00 - 17:00 - disponível, colocar URI do repositório e números dos alunos.
+* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
+* 16:00 - 17:00 - available, insert here the repo URI and students' numbers.
 
-## 2026-01-16 - sexta-feira
+## 2026-01-16 - friday
 
-* 10:00 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
-* 11:00 - 12:00 - disponível, colocar URI do repositório e números dos alunos.
-* 14:00 - 15:00 - disponível, colocar URI do repositório e números dos alunos.
-* 15:00 - 16:00 - disponível, colocar URI do repositório e números dos alunos.
+* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
 
-## 2026-01-20 - terça-feira
+## 2026-01-20 - tuesday
 
-* 10:00 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
-* 11:00 - 12:00 - disponível, colocar URI do repositório e números dos alunos.
-* 14:00 - 15:00 - disponível, colocar URI do repositório e números dos alunos.
-* 15:00 - 16:00 - disponível, colocar URI do repositório e números dos alunos.
-* 16:00 - 17:00 - disponível, colocar URI do repositório e números dos alunos.
+* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
+* 16:00 - 17:00 - available, insert here the repo URI and students' numbers.
 
-## 2026-01-22 - quinta-feira
+## 2026-01-22 - thursday
 
-* 10:00 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
-* 11:00 - 12:00 - disponível, colocar URI do repositório e números dos alunos.
-* 14:00 - 15:00 - disponível, colocar URI do repositório e números dos alunos.
-* 15:00 - 16:00 - disponível, colocar URI do repositório e números dos alunos.
-* 16:00 - 17:00 - disponível, colocar URI do repositório e números dos alunos.
+* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
+* 16:00 - 17:00 - available, insert here the repo URI and students' numbers.
 
-## 2026-01-23 - sexta-feira
+## 2026-01-23 - friday
 
-* 10:00 - 11:00 - disponível, colocar URI do repositório e números dos alunos.
-* 11:00 - 12:00 - disponível, colocar URI do repositório e números dos alunos.
-* 14:00 - 15:00 - disponível, colocar URI do repositório e números dos alunos.
-* 15:00 - 16:00 - disponível, colocar URI do repositório e números dos alunos.
+* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
+* 15:00 - 16:00 - available, insert here the repo URI and students' numbers.
