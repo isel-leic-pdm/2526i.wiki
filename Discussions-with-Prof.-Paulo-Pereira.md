@@ -26,8 +26,8 @@
 ## 2026-01-16 - friday
 
 * 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
-* 11:00 - 12:00 - available, insert here the repo URI and students' numbers.
-* 14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leicg24.git Francisco Santiago 50554, João Viana, Rodrigo Santos
+* 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leicg24.git Francisco Santiago 50554, João Viana, Rodrigo Santos
+* 14:00 - 15:00 - available, insert here the repo URI and students' numbers.
 * 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg09 João Lourenço 51672, Dinis Nunes 52079
 
 ## 2026-01-20 - tuesday
