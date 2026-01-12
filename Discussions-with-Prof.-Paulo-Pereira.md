@@ -27,7 +27,7 @@
 
 ## 2026-01-16 - friday
 
-* 10:00 - 11:00 - available, insert here the repo URI and students' numbers.
+* 10:00 - 11:00 - https://github.com/isel-leic-pdm/course-assignment-leicg40 Umera Aktar 50562, Zülal Ozdemir 54207, Evita Adomonyte 53997, Levente Szentgyörgyi 54217
 * 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leicg24.git Francisco Santiago 50554, João Viana, Rodrigo Santos
 * 14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leicg25 Keira Kabongo-Barazzoli 54213
 * 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg09 João Lourenço 51672, Dinis Nunes 52079
