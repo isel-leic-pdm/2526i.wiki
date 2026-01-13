@@ -17,7 +17,7 @@
 * 14:00 - 15:00 - unavailable.
 * 15:00 - 16:00 - unavailable.
 
-## 2026-01-14 - tuesday
+## 2026-01-13 - tuesday
 
 * 10:00 - 11:00 - unavailable.
 * 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leirtg01 , João Lapão - 51542
