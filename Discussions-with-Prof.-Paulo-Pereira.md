@@ -17,13 +17,13 @@
 * 14:00 - 15:00 - unavailable.
 * 15:00 - 16:00 - unavailable.
 
-## 2026-01-13 - tuesday
+## 2026-01-13 - tuesday (rescheduled to 2026-01-28, wednesday)
 
-* 10:00 - 11:00 - unavailable.
-* 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leirtg01 , João Lapão - 51542
-* 14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leicg08, David Seves - 50495, Diogo Santos - 51752, Martim Ferreira - 51755.
-* 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg02.git Gabriel Mano 51951, Thierry Simões 51967
-* 16:00 - 17:00 - https://github.com/isel-leic-pdm/course-assignment-leicg26 51460-Jorge Albino, 51476-Frederico Silva, 53987-Arne Vanderstraeten
+* ~~10:00 - 11:00 - unavailable.~~
+* ~~11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leirtg01 , João Lapão - 51542~~
+* ~~14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leicg08, David Seves - 50495, Diogo Santos - 51752, Martim Ferreira - 51755.~~
+* ~~15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg02.git Gabriel Mano 51951, Thierry Simões 51967~~
+* ~~16:00 - 17:00 - https://github.com/isel-leic-pdm/course-assignment-leicg26 51460-Jorge Albino, 51476-Frederico Silva, 53987-Arne Vanderstraeten~~
 
 ## 2026-01-16 - friday
 
@@ -54,3 +54,10 @@
 * 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leicg15 , 51423 Pedro, 51271 Alexandre.
 * 14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leic14.git 50467 Guilherme e Andre 51766
 * 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg20 , 50500, 51830 , 51634
+
+## 2026-01-28 - wednesday
+
+* 11:00 - 12:00 - https://github.com/isel-leic-pdm/course-assignment-leirtg01 , João Lapão - 51542
+* 14:00 - 15:00 - https://github.com/isel-leic-pdm/course-assignment-leicg08, David Seves - 50495, Diogo Santos - 51752, Martim Ferreira - 51755.
+* 15:00 - 16:00 - https://github.com/isel-leic-pdm/course-assignment-leicg02.git Gabriel Mano 51951, Thierry Simões 51967
+* 16:00 - 17:00 - https://github.com/isel-leic-pdm/course-assignment-leicg26 51460-Jorge Albino, 51476-Frederico Silva, 53987-Arne Vanderstraeten
